@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <title><%= title %></title>
+</head>
+<body>
+<%- include('partials/navbar') %>
+
+<h1><%= title %></h1>
+<p>Email: <%= email %></p>
+
+<% if (isAvailableForHire) { %>
+    <p style="color: green;">ამჟამად ვიღებ ახალ შეკვეთებს!</p>
+<% } else { %>
+    <p style="color: red;">ამჟამად დაკავებული ვარ სხვა პროექტებით.</p>
+<% } %>
+<%- include('partials/footer') %>
+</body>
+</html>

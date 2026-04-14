@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <title>Projects</title>
+</head>
+<body>
+<%- include('partials/navbar') %>
+
+<h1>ჩემი პროექტები</h1>
+
+<ul>
+    <% myProjects.forEach(function(project) { %>
+        <li>
+            <strong><%= project.name %></strong> - <%= project.tech %>
+
+            <% if (project.completed) { %>
+                ✅ დასრულებული
+            <% } else { %>
+                ⏳ მიმდინარე
+            <% } %>
+        </li>
+    <% }) %>
+</ul>
+
+<%- include('partials/footer') %>
+</body>
+</html>
